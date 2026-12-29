@@ -94,6 +94,9 @@ Alongside standard EasyEDA-named Gerbers (`Gerber_TopLayer.GTL`, `Gerber_BoardOu
 python3 -m unittest discover -s tests -v
 ```
 
+## [Real ldad board manufactured on JLCPCB using this plugin](https://github.com/Bogdan8266/ldad)
+<img src="https://github.com/Bogdan8266/ldad/blob/main/pics/photo_1_2026-12-21_20-37-144.jpg" alt="ldad front view" width="50%">
+
 ## Acknowledgements
 
 Format documentation and prior community research:
